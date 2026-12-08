@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://shoot.mbbs.kr/sitemap.xml
+
+#DaumWebMasterTool:20a7f21b4453723528716bc11054d38c64abefd935068307dd7eb23e1fda061d:1kNYC9tT1d+z9+cZN4i42A==
